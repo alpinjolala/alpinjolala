@@ -16,7 +16,7 @@
 
 - 📚 I’m currently a **Lecturer in Islamic Library and Information Science**, bridging the gap between traditional knowledge and modern technology.
 - 👀 I’m highly interested in **continuous learning** and exploring how technology can solve real-world problems.
-- 🌱 I’m currently deep-diving into **Full Stack Development** to expand my technical skill set.
+- 🌱 I’m currently deep-diving into **Full Stack Development** to expand my technical skill set (Beginner).
 - 💞️ I’m looking to collaborate on **open-source projects, educational tools, or anything that I can contribute to**.
 - 📫 How to reach me: Let's connect!
 
