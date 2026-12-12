@@ -11,8 +11,7 @@
   <p>
     <a href="#tentang-saya">Tentang</a> •
     <a href="#proyek-unggulan">Proyek Unggulan</a> •
-    <a href="#tech-stack">Tech Stack</a> •
-    <a href="#aktivitas-live">Aktivitas Live</a> •
+    <a href="#tech-stack-&-profil-akademik">Tech Stack</a> 
     <a href="#ekosistem">Ekosistem</a>
   </p>
 </div>
@@ -66,7 +65,7 @@ Bagi saya, latar belakang Non-IT bukan penghalang untuk membangun solusi digital
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>🧩 Academic Metadata & Indexing Toolkit</h4>
+      <h4>🧩 <a href="https://github.com/alpinjolala/sinta-google-scholar-scraper-pro">Academic Metadata & Indexing Toolkit</a></h4>
       <p>Ekstensi peramban dan modul otomasi untuk ekstraksi serta validasi metadata publikasi ilmiah dari SINTA, GARUDA, dan Google Scholar.</p>
       <p>
         <img src="https://img.shields.io/badge/Chrome_MV3-10B981?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome Extension" />
