@@ -19,6 +19,9 @@
 
 ---
 
+<img src="https://komarev.com/ghpvc/?username=alfinramadhan&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
+</div>
+
 ### Tentang Saya
 
 Saya adalah **orang Non-IT yang sedang belajar IT** secara otodidak dan kolaboratif—berlatar belakang akademik sebagai anak **Ilmu Perpustakaan dan Informasi Islam (IPII)** di **UIN Antasari Banjarmasin**, namun antusias mengeksplorasi pemrograman web, otomasi **Google Environtment**, serta pengembangan tema **Blogger XML** untuk kebutuhan perpustakaan dan edukasi.
