@@ -11,8 +11,8 @@
   <p>
     <a href="#tentang-saya">Tentang</a> •
     <a href="#proyek-unggulan">Proyek Unggulan</a> •
-    <a href="#tech-stack-profil-akademik">Tech Stack</a> •
-    <a href="#ekosistem-kolaborasi">Ekosistem</a>
+    <a href="#tech-stack-dan-profil-akademik">Tech Stack</a> •
+    <a href="#ekosistem-dan-kolaborasi">Ekosistem</a>
   </p>
 </div>
 
@@ -77,7 +77,7 @@ Bagi saya, latar belakang Non-IT bukan penghalang untuk membangun solusi digital
 
 ---
 
-### Tech Stack & Profil Akademik
+### Tech Stack dan Profil Akademik
 
 <details>
   <summary><b>Klik untuk melihat Tech Stack yang sedang dipelajari & Metrik Riset</b></summary>
@@ -121,7 +121,7 @@ Bagi saya, latar belakang Non-IT bukan penghalang untuk membangun solusi digital
 
 ---
 
-### Ekosistem & Kolaborasi
+### Ekosistem dan Kolaborasi
 
 <div align="center">
   <a href="https://www.muhalfinramadhan.web.id"><img src="https://img.shields.io/badge/Website-muhalfinramadhan.web.id-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
