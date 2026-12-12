@@ -4,7 +4,7 @@
     <img alt="Muhammad Alfin Ramadhan Banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:2563EB,100:10B981&height=200&section=header&text=Muhammad%20Alfin%20Ramadhan&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Lecturer%20%7C%20Non-IT%20Learning%20IT%20%26%20Web%20Dev%20%7C%20Long-life%20Learner&descSize=16&descAlignY=58" width="100%" />
   </picture>
 
-  <a href="https://muhalfinramadhan.web.id">
+  <a href="https://www.muhalfinramadhan.web.id">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1200&color=2563EB&center=true&vCenter=true&width=760&lines=Dosen+Ilmu+Perpustakaan+%26+Informasi+Islam+(UIN+Antasari);Orang+Non-IT+yang+Sedang+Belajar+IT+%26+Web+Dev;Membangun+Sistem+Perpustakaan+%26+Blogger+XML;Long-life+Learner+%E2%80%A2+Senandika+Nan+Amerta" alt="Typing SVG" />
   </a>
 
@@ -30,7 +30,7 @@ Saya adalah **orang Non-IT yang sedang belajar IT** secara otodidak dan kolabora
 Bagi saya, latar belakang Non-IT bukan penghalang untuk membangun solusi digital yang bermanfaat. Melalui ruang berbagi **Senandika Nan Amerta**, saya mendokumentasikan proses belajar _coding_ dari dasar, pemanfaatan AI praktis untuk merakit aplikasi web, dan perjalanan menjadi pembelajar sepanjang hayat (_long-life learner_).
 
 - **Fokus Belajar & Berkarya:** Sistem automasi perpustakaan sekolah/kampus, integrasi metadata ilmiah, dan aplikasi web ringan tanpa biaya server.
-- **Portal Utama:** [muhalfinramadhan.web.id](https://muhalfinramadhan.web.id) | [Portofolio](https://portofolio.muhalfinramadhan.web.id) | [E-Learning](https://e-learning.muhalfinramadhan.web.id)
+- **Portal Utama:** [muhalfinramadhan.web.id](https://www.muhalfinramadhan.web.id) | [Portofolio](https://www.portofolio.muhalfinramadhan.web.id) | [E-Learning](https://www.e-learning.muhalfinramadhan.web.id)
 
 ---
 
@@ -44,7 +44,7 @@ Bagi saya, latar belakang Non-IT bukan penghalang untuk membangun solusi digital
       <p>
         <img src="https://img.shields.io/badge/Blogger_XML-2563EB?style=flat-square&logo=blogger&logoColor=white" alt="Blogger XML" />
         <img src="https://img.shields.io/badge/Vanilla_JS-FACC15?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-        <a href="https://pustakaku.muhalfinramadhan.web.id"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square" alt="Demo" /></a>
+        <a href="https://www.pustakaku.muhalfinramadhan.web.id"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square" alt="Demo" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -125,8 +125,8 @@ Bagi saya, latar belakang Non-IT bukan penghalang untuk membangun solusi digital
 ### Ekosistem & Kolaborasi
 
 <div align="center">
-  <a href="https://muhalfinramadhan.web.id"><img src="https://img.shields.io/badge/Website-muhalfinramadhan.web.id-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://www.muhalfinramadhan.web.id"><img src="https://img.shields.io/badge/Website-muhalfinramadhan.web.id-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://www.portofolio.muhalfinramadhan.web.id/"><img src="https://img.shields.io/badge/Portofolio-Showcase-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portofolio" /></a>
-  <a href="https://pustakaku.muhalfinramadhan.web.id"><img src="https://img.shields.io/badge/PustakaKu-Library_Theme-38BDF8?style=for-the-badge&logo=bookstack&logoColor=white" alt="PustakaKu" /></a>
-  <a href="https://e-learning.muhalfinramadhan.web.id"><img src="https://img.shields.io/badge/E--Learning-Senandika_Nan_Amerta-FACC15?style=for-the-badge&logo=youtube&logoColor=black" alt="E-Learning" /></a>
+  <a href="https://www.pustakaku.muhalfinramadhan.web.id"><img src="https://img.shields.io/badge/PustakaKu-Library_Theme-38BDF8?style=for-the-badge&logo=bookstack&logoColor=white" alt="PustakaKu" /></a>
+  <a href="https://www.e-learning.muhalfinramadhan.web.id"><img src="https://img.shields.io/badge/E--Learning-Senandika_Nan_Amerta-FACC15?style=for-the-badge&logo=youtube&logoColor=black" alt="E-Learning" /></a>
 </div>
