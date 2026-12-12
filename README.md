@@ -19,6 +19,7 @@
 
 ---
 
+<div align="center">
 <img src="https://komarev.com/ghpvc/?username=alfinramadhan&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
 </div>
 
@@ -125,7 +126,7 @@ Bagi saya, latar belakang Non-IT bukan penghalang untuk membangun solusi digital
 
 <div align="center">
   <a href="https://muhalfinramadhan.web.id"><img src="https://img.shields.io/badge/Website-muhalfinramadhan.web.id-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://portofolio.muhalfinramadhan.web.id"><img src="https://img.shields.io/badge/Portofolio-Showcase-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portofolio" /></a>
+  <a href="https://www.portofolio.muhalfinramadhan.web.id/"><img src="https://img.shields.io/badge/Portofolio-Showcase-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portofolio" /></a>
   <a href="https://pustakaku.muhalfinramadhan.web.id"><img src="https://img.shields.io/badge/PustakaKu-Library_Theme-38BDF8?style=for-the-badge&logo=bookstack&logoColor=white" alt="PustakaKu" /></a>
   <a href="https://e-learning.muhalfinramadhan.web.id"><img src="https://img.shields.io/badge/E--Learning-Senandika_Nan_Amerta-FACC15?style=for-the-badge&logo=youtube&logoColor=black" alt="E-Learning" /></a>
 </div>
