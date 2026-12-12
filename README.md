@@ -11,8 +11,8 @@
   <p>
     <a href="#tentang-saya">Tentang</a> •
     <a href="#proyek-unggulan">Proyek Unggulan</a> •
-    <a href="#tech-stack-&-profil-akademik">Tech Stack</a> 
-    <a href="#ekosistem">Ekosistem</a>
+    <a href="#tech-stack-&-profil-akademik">Tech Stack</a> •
+    <a href="#ekosistem-&-kolaborasi">Ekosistem</a>
   </p>
 </div>
 
